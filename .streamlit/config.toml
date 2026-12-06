@@ -1,0 +1,16 @@
+# Theme of the Streamlit edition (review_app.py).
+# Calm teal on white: readable for hours of screening, neutral enough to brand.
+
+[theme]
+base = "light"
+primaryColor = "#0E7490"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6F8"
+textColor = "#1F2937"
+font = "sans serif"
+
+[server]
+maxUploadSize = 500
+
+[browser]
+gatherUsageStats = false

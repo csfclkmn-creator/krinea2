@@ -1,0 +1,47 @@
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+.pytest_cache/
+.venv/
+
+# Secrets: every .env variant stays local; only the documented template is tracked
+.env
+.env.*
+!.env.example
+
+# Local databases (Streamlit edition, API development database, backups)
+*.db
+*.db-journal
+*.db.bak
+*.sqlite*
+# API development storage (uploaded PDFs, DATA_DIR default)
+/apps/api/data/
+
+# Local data of the workbench (keep out of the repository)
+_review_pdfs/
+_pdf_cache/
+_last_bad_response.txt
+
+# Exports and personal working files
+*.xlsx
+*.xlsm
+*.zip
+charts/
+
+# JavaScript / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.pnpm-store/
+
+# Python packaging
+*.egg-info/
+build/
+dist/
+
+# Product video (apps/video): generated artefacts; the published MP4s live in apps/web/public/video
+apps/video/.hyperframes/
+apps/video/renders/
+apps/video/node_modules/

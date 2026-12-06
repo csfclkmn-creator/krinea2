@@ -1,0 +1,1002 @@
+{
+  "common": {
+    "appName": "Krinea",
+    "tagline": "Systematic reviews, judged on the evidence.",
+    "signIn": "Sign in",
+    "signUp": "Create an account",
+    "signOut": "Sign out",
+    "save": "Save",
+    "saved": "Saved",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "close": "Close",
+    "loading": "Loading…",
+    "search": "Search",
+    "previous": "Previous",
+    "next": "Next",
+    "of": "of",
+    "all": "All",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No",
+    "download": "Download",
+    "error": "Something went wrong",
+    "language": "Language",
+    "settings": "Settings",
+    "reviews": "Reviews",
+    "role": {
+      "owner": "Owner",
+      "admin": "Admin",
+      "reviewer": "Reviewer",
+      "viewer": "Viewer"
+    },
+    "decision": {
+      "include": "Include",
+      "maybe": "Maybe",
+      "exclude": "Exclude",
+      "conflict": "Conflict",
+      "pending": "Pending"
+    },
+    "admin": "Administration",
+    "job": {
+      "queued": "Waiting for its turn",
+      "running": "In progress"
+    }
+  },
+  "nav": {
+    "howItWorks": "How it works",
+    "pricing": "Pricing",
+    "docs": "Docs",
+    "source": "Source",
+    "github": "Source code on GitHub",
+    "app": "Open the app",
+    "about": "About",
+    "menu": "Menu",
+    "footer": {
+      "product": "Product",
+      "project": "Project",
+      "legal": "Legal",
+      "selfHost": "Self-hosting",
+      "releases": "Releases",
+      "contact": "Contact",
+      "privacy": "Privacy policy",
+      "terms": "Terms of service",
+      "legalNotice": "Legal notice",
+      "independence": "An independent open-source project, not affiliated with or endorsed by any institution. Hosted in Frankfurt (EU).",
+      "licences": "Application AGPL-3.0, core engine MIT · PRISMA 2020 templates reproduced under CC BY 4.0 (prisma-statement.org)",
+      "security": "Security",
+      "resources": "Resources",
+      "prisma": "PRISMA 2020 statement",
+      "cite": "How to cite",
+      "support": "Support the project"
+    }
+  },
+  "marketing": {
+    "hero": {
+      "title": "Systematic reviews: the AI extracts the data, you verify it.",
+      "lede": "Krinea keeps your whole systematic review in one place, from importing references to the PRISMA 2020 diagram. For extraction, the AI fills in your form and quotes the exact sentence behind each value, so you only have to check. Open source, alone or as a team.",
+      "primary": "Create a free account",
+      "secondary": "See how it works",
+      "note": "No credit card. AGPL-3.0. Hosted in Frankfurt (EU) or on your own server.",
+      "demoCaption": "Live demo built from the real screening view, on a sample review of 55 fictitious records."
+    },
+    "demo": {
+      "stage": "Title and abstract",
+      "progress": "{done, number} / {total, number} screened by you",
+      "reason": "Exclusion reason",
+      "note": "Note",
+      "hint": "I include · M maybe · E exclude",
+      "pause": "Pause the demo",
+      "play": "Play the demo"
+    },
+    "facts": {
+      "licence": {
+        "label": "Licence",
+        "value": "AGPL-3.0, engine under MIT"
+      },
+      "imports": {
+        "label": "Imports",
+        "value": "RIS, BibTeX, PubMed, Web of Science, CSV, TSV, Excel"
+      },
+      "screening": {
+        "label": "Screening",
+        "value": "Alone or as a team, blind, with disagreements handled"
+      },
+      "reporting": {
+        "label": "Reporting",
+        "value": "PRISMA 2020 counts and diagram"
+      },
+      "hosting": {
+        "label": "Hosting",
+        "value": "Frankfurt (EU), or your own server"
+      }
+    },
+    "how": {
+      "title": "One review, five stages.",
+      "lede": "A systematic review goes through five stages, and Krinea keeps them in one workspace from which everything can be exported at any time. The screens below are the real application, on a sample review of 55 fictitious records.",
+      "stage": "Stage {n} of 5",
+      "tabs": {
+        "import": "Import",
+        "dedup": "Deduplicate",
+        "screen": "Screen",
+        "extract": "Extract",
+        "report": "Report"
+      },
+      "import": {
+        "title": "Import every search export.",
+        "b1": "Drop in your RIS, BibTeX, PubMed, Web of Science, CSV, TSV or Excel files: the format is recognised on upload.",
+        "b2": "Each file is kept as a separate batch, with its source database and the date it came in.",
+        "b3": "From that first import, the counts per source start feeding the PRISMA diagram.",
+        "alt": "Data page of a review: three count tiles, the import box and a table of two imported files"
+      },
+      "dedup": {
+        "title": "Remove duplicates, keep the evidence.",
+        "b1": "References that share a DOI or a title are merged on their own.",
+        "b2": "When the resemblance is less clear, Krinea shows you both records side by side with their similarity score, and you make the call.",
+        "b3": "Any merge can be undone.",
+        "alt": "Duplicates panel with two similarity sliders and pairs of near-identical records to check"
+      },
+      "screen": {
+        "title": "Screen the studies, alone or as a team.",
+        "b1": "Screening starts on title and abstract and moves on to full text, with your keywords highlighted and the I, M and E shortcuts to keep the pace.",
+        "b2": "In double screening, each reviewer decides without seeing the others' choice; the disagreements are then gathered in one list to be settled.",
+        "b3": "Every decision is recorded with its reason, its author and its time.",
+        "alt": "Screening view: the record list with progress, a record card with highlighted keywords and the Include, Maybe and Exclude buttons"
+      },
+      "extract": {
+        "title": "Extract with quotes you can check.",
+        "b1": "You design the form, then the AI fills it in from each PDF.",
+        "b2": "Every proposed value comes with the exact passage it was taken from, so you can check it without reopening the paper.",
+        "b3": "Until a person has validated it, a value is only a proposal.",
+        "alt": "Extraction form with values and, under each value, the sentence it was taken from"
+      },
+      "report": {
+        "title": "Report with the official PRISMA 2020 diagram.",
+        "b1": "The diagram's counts are computed from your decisions, so there is nothing to retype.",
+        "b2": "You can then download the diagram as SVG, and the records of each stage as RIS, CSV or Excel, filtered by decision, exclusion reason, file or label.",
+        "b3": "The decision log exports too, for traceability.",
+        "alt": "PRISMA 2020 page: six count tiles, the Download SVG button and the top of the flow diagram"
+      }
+    },
+    "photoBand": {
+      "caption": "Reading at a library desk. Photo: Tima Miroshnichenko, Pexels.",
+      "alt": "A researcher reading on a laptop at a library desk, open books beside him"
+    },
+    "story": {
+      "title": "Built by a researcher who needed it.",
+      "p1": "Krinea began as a script written during a real systematic review on long-term energy-system models in Africa. Its author needed to pull structured data out of hundreds of PDFs without losing track of where each value came from. The script grew a form, then a quote next to every value, then a screening step so the same team could decide which papers to read at all.",
+      "p2": "Today Krinea is an independent open-source project maintained by one developer-researcher based in France, with no company behind it. The hosted edition runs in Frankfurt and is free while it is in beta. The code is AGPL-3.0, so whatever happens to the hosted edition, you can run it yourself.",
+      "link": "Read the full story"
+    },
+    "two": {
+      "title": "Built for teams, disagreements included.",
+      "lede": "Most reviews are done by several people, and that is exactly what Krinea was designed for. Each reviewer works on their own, blind if the review calls for it, and the disagreements are then gathered in one list where they can be settled with full context, while everyone's progress stays visible.",
+      "f1": "Single or double screening, chosen per review, whatever the size of the team.",
+      "f2": "Blind mode applies at every stage, on title and abstract as on full text.",
+      "f3": "A disagreement is settled with both decisions and their reasons on screen, and the final call is logged.",
+      "link": "Invite a colleague from the review settings",
+      "credit": "Photo: Kaboompics, Pexels.",
+      "alt": "Two colleagues going through a printed report together at a desk"
+    },
+    "principles": {
+      "title": "Six things Krinea will not change its mind about.",
+      "ai": {
+        "title": "The AI suggests. A person decides.",
+        "text": "Its suggestions are stored apart from the decisions, so they never count as one until someone has made them their own."
+      },
+      "reason": {
+        "title": "Every decision keeps its reason.",
+        "text": "Whether it is an inclusion, an exclusion or a doubt, the reason, the author and the time go into a log you can export."
+      },
+      "blind": {
+        "title": "Double screening is blind.",
+        "text": "Each reviewer decides without seeing the other's choice, and only once both decisions are in do the disagreements show up."
+      },
+      "yours": {
+        "title": "Your data leaves when you want.",
+        "text": "References, the decision log, extractions and the PRISMA diagram export as RIS, CSV or Excel, at any time and without a subscription."
+      },
+      "open": {
+        "title": "Open source, for good.",
+        "text": "The application is released under AGPL-3.0 and the engine under MIT, so you can host it yourself with Docker Compose or the Render blueprint."
+      },
+      "lang": {
+        "title": "In French and in English.",
+        "text": "The interface, the e-mails and this site were written in both languages, separately rather than machine-translated."
+      }
+    },
+    "open": {
+      "title": "Built in the open.",
+      "lede": "Krinea is at version {version}. Every change is public. The three most recent, from the repository:",
+      "releases": "All releases on GitHub",
+      "roadmap": "Roadmap and open issues",
+      "credit": "Photo: Kaboompics, Pexels.",
+      "alt": "A hand highlighting a passage in a textbook with a teal highlighter"
+    },
+    "faq": {
+      "title": "Questions people ask first.",
+      "more": "Anything else: <contact>write to us</contact> or <discussions>open a discussion on GitHub</discussions>.",
+      "items": {
+        "free": {
+          "q": "Is it free?",
+          "a": "Yes. While Krinea is in beta, the hosted edition is free with every feature, and self-hosting will stay free whatever happens. The Pro and Institution plans will only open once billing and the legal documents are ready, and nothing is charged unless you subscribe yourself."
+        },
+        "data": {
+          "q": "Where is my data stored?",
+          "a": "Your data is hosted in Frankfurt, Germany, on servers run by Render. If you install Krinea on your own infrastructure, it stays wherever you put it. The privacy policy details what is kept and for how long."
+        },
+        "import": {
+          "q": "Can I import from Zotero, EndNote or Mendeley?",
+          "a": "Yes, through an export. Your reference manager can produce a RIS or BibTeX file, which Krinea reads directly, as it does PubMed, Web of Science and Scopus exports. A direct Zotero connection does not exist yet."
+        },
+        "conflict": {
+          "q": "What happens when two reviewers disagree?",
+          "a": "The record is then flagged as a disagreement. Both decisions appear side by side with their reasons, and the person responsible for the review makes the final call. Every vote stays in the decision log."
+        },
+        "ai": {
+          "q": "Does the AI decide anything?",
+          "a": "No. It proposes a decision with a reason, or fills in an extraction form quoting a passage for each field, but its proposals are stored apart and only a person can include, exclude or validate. You use your own API key for this."
+        },
+        "selfhost": {
+          "q": "Can I self-host it?",
+          "a": "Yes. The repository ships a Docker Compose file and a Render blueprint, and since the application is under AGPL-3.0 and the engine under MIT, nothing stops you from installing it on your own servers."
+        }
+      }
+    },
+    "closing": {
+      "title": "Start your first review. It is free.",
+      "lede": "Import a first search export, invite a colleague if you like, and move forward knowing that everything stays exportable, from day one.",
+      "primary": "Create a free account",
+      "secondary": "Read the documentation"
+    },
+    "about": {
+      "photoCredit": "The Balme Library at the University of Ghana, Accra. Photo: Maxx Sas, Pexels."
+    },
+    "footer": "Made for evidence synthesis. © {year} Krinea.",
+    "video": {
+      "kicker": "Krinea in 40 seconds",
+      "title": "One complete review, from import to PRISMA diagram.",
+      "text": "The screens are the real application, on a sample review of 55 fictitious records. No sound.",
+      "play": "Play the video",
+      "pause": "Pause",
+      "aria": "Krinea presented in 40 seconds, without sound",
+      "caption": "Video made from real screenshots of the application. Names, papers and figures are fictitious."
+    }
+  },
+  "pricing": {
+    "title": "Simple pricing, open code.",
+    "subtitle": "You can host Krinea yourself, free forever, or let us run it so your reviewers only have to review.",
+    "available": "Available now",
+    "planned": "Planned",
+    "faqTitle": "Questions about plans and hosting.",
+    "monthly": "per month, billed yearly",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "€0",
+        "tagline": "For a single reviewer getting started",
+        "features": [
+          "Every feature, blind double screening and conflicts included",
+          "Unlimited records",
+          "Bring your own AI key",
+          "PRISMA 2020 exports",
+          "Planned once paid plans open: 1 active review, up to 2 collaborators"
+        ],
+        "cta": "Start free"
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "€9",
+        "tagline": "For research teams",
+        "features": [
+          "Everything in Free",
+          "Unlimited reviews",
+          "Unlimited collaborators",
+          "Included AI credits each month",
+          "Priority support"
+        ],
+        "cta": "Join the waitlist"
+      },
+      "institution": {
+        "name": "Institution",
+        "price": "Custom",
+        "tagline": "For universities and organisations",
+        "features": [
+          "Single sign-on",
+          "Admin console and invoicing",
+          "Data residency options",
+          "Onboarding for librarians",
+          "Service agreement"
+        ],
+        "cta": "Talk to us"
+      }
+    },
+    "selfhost": "Prefer your own server? The Docker image and Render blueprint are in the repository.",
+    "lowIncome": "Free Pro access for reviewers at institutions in low-income countries.",
+    "paidSoon": "Paid plans open once our terms, privacy policy and data processing agreement are published. Nothing is charged before you explicitly subscribe.",
+    "lowIncomeCta": "Write to us.",
+    "support": {
+      "title": "Support the project",
+      "text": "Krinea is free, and self-hosting will stay free. The hosted edition still costs money every month: servers, domain name, mailbox. If Krinea saves you time and you want to help, you can buy the maintainer a coffee.",
+      "cta": "Buy me a coffee",
+      "note": "Donations are voluntary, unlock nothing and are not tax deductible."
+    }
+  },
+  "auth": {
+    "signInTitle": "Welcome back",
+    "signUpTitle": "Create your Krinea account",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "passwordHint": "At least 8 characters",
+    "magicTitle": "Or get a sign-in link by email",
+    "magicButton": "Email me a link",
+    "magicSent": "Check your inbox for the sign-in link.",
+    "magicChecking": "Signing you in…",
+    "magicInvalid": "This link is invalid or has expired. Ask for a new one.",
+    "noAccount": "No account yet?",
+    "haveAccount": "Already have an account?",
+    "inviteTitle": "You are invited",
+    "inviteText": "{inviter} invites you to join “{title}” as {role}.",
+    "inviteAccept": "Accept and open the review",
+    "inviteNeedAccount": "Sign in or create an account with {email} to accept.",
+    "google": "Continue with Google",
+    "googleError": "Google sign-in failed. Try again or use your e-mail.",
+    "or": "or",
+    "consent": "By creating an account you accept the <terms>terms of service</terms> and the <privacy>privacy policy</privacy>.",
+    "magicAgain": "Send another link",
+    "reassurance": "Free during the beta. No credit card. You can delete your account and its data at any time."
+  },
+  "reviews": {
+    "title": "Your reviews",
+    "new": "New review",
+    "empty": "No review yet. Create your first one.",
+    "records": "{n, plural, one {# record} other {# records}}",
+    "members": "{n, plural, one {# member} other {# members}}",
+    "progress": "{p}% screened by you",
+    "createTitle": "Create a review",
+    "createText": "You can change everything later in the review settings.",
+    "fields": {
+      "title": "Title",
+      "question": "Research question",
+      "description": "Description",
+      "type": "Type"
+    },
+    "types": {
+      "systematic": "Systematic review",
+      "scoping": "Scoping review",
+      "rapid": "Rapid review",
+      "umbrella": "Umbrella review",
+      "other": "Other"
+    },
+    "create": "Create"
+  },
+  "review": {
+    "tabs": {
+      "overview": "Overview",
+      "data": "Data",
+      "screening": "Screening",
+      "fulltext": "Full text",
+      "extraction": "Extraction",
+      "prisma": "PRISMA",
+      "exports": "Exports",
+      "settings": "Settings"
+    },
+    "overview": {
+      "title": "Overview",
+      "identified": "Records identified",
+      "duplicates": "Duplicates removed",
+      "toScreen": "To screen (title & abstract)",
+      "fullTexts": "Full texts to assess",
+      "included": "Studies included",
+      "yourProgress": "Your progress",
+      "teamProgress": "Team progress",
+      "decisions": "Decisions",
+      "activity": "Recent activity",
+      "left": "{n, number} left",
+      "timeSpent": "{t} spent",
+      "throughput": "Decisions per day",
+      "noActivity": "Nothing yet. Start by importing search results.",
+      "conflicts": "{n} conflicts to resolve",
+      "unique": "{n, number} unique",
+      "pool": "{n, plural, one {# record} other {# records}}",
+      "kind": {
+        "import": "imported a file",
+        "import_deleted": "deleted an import",
+        "dedup": "ran the duplicate detection",
+        "dedup_restored": "restored duplicates",
+        "ai_screen": "asked the AI for suggestions",
+        "extraction_run": "ran the AI extraction",
+        "extraction_verified": "verified an extraction",
+        "bulk_decision": "decided several records at once",
+        "search_keywords": "edited the keywords of a search",
+        "search_criteria": "edited the criteria of a search",
+        "review_created": "created the review",
+        "review_updated": "edited the settings",
+        "invited": "invited a member",
+        "joined": "joined the review"
+      },
+      "stage": {
+        "ta": "Title & abstract",
+        "ft": "Full text"
+      }
+    },
+    "data": {
+      "title": "Data",
+      "imports": "Imports",
+      "upload": "Add search results",
+      "uploadHint": "RIS, BibTeX, PubMed .nbib, Web of Science .txt, CSV, TSV or Excel",
+      "sourceLabel": "Source database (optional)",
+      "import": "Import",
+      "imported": "{n} records imported from {file}",
+      "skipped": "{n} skipped without title or DOI",
+      "deleteImport": "Delete this import",
+      "duplicates": "Duplicates",
+      "runDedup": "Detect duplicates",
+      "dedupText": "Duplicates are never deleted: they are set aside, and you can bring them back at any time.",
+      "autoThreshold": "Merge automatically from {n}% similar titles",
+      "askThreshold": "Ask me from {n}%",
+      "dedupDone": "{removed, plural, one {# duplicate removed} other {# duplicates removed}}, {possible, plural, one {# pair to check} other {# pairs to check}}",
+      "candidates": "Pairs to check",
+      "noCandidates": "No pair waiting for you.",
+      "different": "Different, keep both",
+      "removed": "Set aside as duplicates",
+      "restore": "Restore",
+      "keptAs": "kept as #{id}",
+      "records": "All records",
+      "unique": "{n, number} unique",
+      "duplicateTag": "duplicate",
+      "columns": {
+        "title": "Title",
+        "year": "Year",
+        "source": "Source",
+        "status": "Status",
+        "pdf": "PDF",
+        "file": "File",
+        "format": "Format",
+        "records": "Records",
+        "date": "Date",
+        "match": "Match"
+      },
+      "keepThis": "Keep this one",
+      "suggested": "Suggested",
+      "keepHint": "Same study? Keep one: its empty fields are filled from the other, and both sources are counted for PRISMA.",
+      "keeperDefault": "When duplicates are merged, the most complete record is kept.",
+      "keeperOrdered": "When duplicates are merged, the record from the first database in this order is kept: {order}.",
+      "keeperLink": "Change the rule",
+      "explainExact": "Same DOI or identical title: always merged.",
+      "explainAuto": "Titles at least {auto}% similar, with the same first author or the same year: merged automatically.",
+      "explainAsk": "Titles {ask}% to {auto}% similar: shown below, you decide.",
+      "explainBelow": "Under {ask}%: treated as different studies.",
+      "keeperFiles": "When duplicates are merged, the record from the first imported file in your order is kept.",
+      "restoreAll": "Restore all",
+      "restoreAllConfirm": "Bring back all {n} duplicates? Kept records get their own values back; pairs you marked as different stay so.",
+      "restoredAll": "{n} records restored",
+      "dedupRunning": "Detecting duplicates",
+      "dedupFailed": "Duplicate detection did not finish. Run it again.",
+      "removedShown": "Showing the first {n} of {total}."
+    },
+    "bulkPdf": {
+      "open": "Add several PDFs",
+      "title": "Add several PDFs",
+      "intro": "Choose the PDFs of studies included at title and abstract. Krinea finds the study of each one by its DOI (in the file, on its first page or in its name), its title or its file name. Check the list, then add them.",
+      "pick": "Choose PDFs",
+      "drop": "or drop them here",
+      "reading": "Reading the PDF…",
+      "readingCount": "Reading {done} of {total}…",
+      "how": {
+        "doi": "Found by its DOI",
+        "title": "Found by its title",
+        "filename": "Found by its file name",
+        "none": "Study not found: choose it, or leave the file out"
+      },
+      "replaces": "This study already has a PDF: it will be replaced.",
+      "study": "Study",
+      "skip": "Leave this file out",
+      "hasPdf": "has a PDF",
+      "adding": "Adding…",
+      "addedOne": "Added",
+      "add": "{n, plural, =0 {Add} one {Add # PDF} other {Add # PDFs}}",
+      "added": "{n, plural, one {# PDF added} other {# PDFs added}}",
+      "summary": "{n, plural, =0 {No PDF to add yet.} one {# PDF to add.} other {# PDFs to add.}}",
+      "cardTitle": "PDFs",
+      "cardText": "Add the PDFs of many studies at once: Krinea finds the study of each one, and you check before they are added."
+    },
+    "screening": {
+      "views": {
+        "todo": "To screen",
+        "mine_include": "Included by me",
+        "mine_maybe": "Maybe",
+        "mine_exclude": "Excluded by me",
+        "conflict": "Conflicts",
+        "include": "Included",
+        "exclude": "Excluded",
+        "pending": "Pending",
+        "no_pdf": "No PDF yet",
+        "not_retrieved": "Not retrievable",
+        "all": "All"
+      },
+      "search": "Search title, authors, abstract…",
+      "empty": "Nothing in this view.",
+      "allDone": "You screened everything in this stage.",
+      "noAbstract": "No abstract in the export.",
+      "keywords": "Keywords",
+      "reason": "Exclusion reason",
+      "noReason": "No reason",
+      "note": "Note",
+      "labels": "Labels",
+      "labelsHint": "Comma-separated",
+      "addNote": "Add a note…",
+      "yourDecision": "Your decision",
+      "others": "Other reviewers",
+      "blindHidden": "Hidden in blind mode",
+      "consensus": "Resolve as consensus",
+      "aiSuggests": "AI suggests",
+      "acceptAi": "Accept suggestion",
+      "runAi": "Ask the AI for suggestions",
+      "aiLimit": "Records to analyse",
+      "aiDone": "{ok, plural, one {# suggestion saved} other {# suggestions saved}}",
+      "aiNeedKey": "Add your AI key in the AI panel, or upgrade for included credits.",
+      "shortcuts": "Shortcuts",
+      "shortcutList": "I include · M maybe · E exclude · ← → navigate · P open PDF",
+      "untitled": "(untitled)",
+      "reviewersPerRecord": "{n, plural, one {# reviewer} other {# reviewers}} per record",
+      "blindOn": "Blind mode on",
+      "blindOff": "Blind mode off",
+      "aiTitle": "AI",
+      "progress": "{done, number} / {total, number} screened by you",
+      "progressNotRetrieved": "{n} not retrievable",
+      "fullText": "Full text",
+      "uploadPdf": "Upload PDF",
+      "fetchPdf": "Find open-access PDF",
+      "notRetrieved": "Not retrievable",
+      "notRetrievedOn": "Flagged as not retrieved",
+      "openPdf": "Open PDF",
+      "replacePdf": "Replace PDF",
+      "removePdf": "Remove PDF",
+      "removePdfConfirm": "Remove the PDF of this reference? You can add another one afterwards.",
+      "noPdf": "No PDF yet. Upload it or try the open-access lookup.",
+      "clearDecision": "Clear my decision",
+      "filters": "Filters",
+      "includeKw": "Include keywords",
+      "excludeKw": "Exclude keywords",
+      "keywordsTitle": "Keywords",
+      "addInclude": "Add a green keyword…",
+      "addExclude": "Add a red keyword…",
+      "keywordHint": "Enter to add. For several at once, separate them with commas or paste a list (one per line or cell). * as wildcard. Click a keyword to filter the records.",
+      "filterBy": "Show only the records that mention “{keyword}”",
+      "aiProvider": "Provider:",
+      "aiChange": "change",
+      "aiNoKey": "No {provider} key on file yet. Paste yours to get suggestions in this review and all your others.",
+      "aiKeyPlaceholder": "API key",
+      "aiKeySave": "Save key",
+      "aiKeySaved": "Key saved. It is encrypted and never shown again.",
+      "aiKeyStored": "Encrypted at rest, never logged, removable at any time.",
+      "aiRemoveKey": "remove",
+      "aiCredits": "Included credits: {n} tokens left this month.",
+      "aiKeyMore": "How keys are protected",
+      "allFiles": "All files",
+      "viewFilter": "Records shown",
+      "fileFilter": "Imported file",
+      "kwReview": "This review",
+      "kwSearch": "This search: {file}",
+      "kwSearchHint": "Highlighted in addition, on the records this search found.",
+      "kwSearchFilterHint": "Some searches have their own keywords: pick a file above to see or edit them.",
+      "searchCriteriaTitle": "Criteria of the search",
+      "searchQuestion": "Sub-question",
+      "searchInclusion": "Inclusion criteria",
+      "searchExclusion": "Exclusion criteria",
+      "searchCriteriaNone": "No criteria of its own: the review's apply.",
+      "searchCriteriaAdd": "Add",
+      "searchCriteriaEdit": "Edit",
+      "searchCriteriaHint": "They add to the review's criteria, for you and for the AI.",
+      "allLabels": "All labels",
+      "labelFilter": "Label",
+      "aiRunning": "AI suggestions",
+      "aiFailed": "The AI suggestions did not finish. Run them again.",
+      "kwRemove": "Stop filtering by “{keyword}”",
+      "clearSearch": "Clear the search",
+      "kwFilterTitle": "Records that mention",
+      "kwFilterMore": "Click other keywords to combine them.",
+      "kwModeLabel": "Keywords to match",
+      "kwModeAll": "All of them",
+      "kwModeAny": "At least one",
+      "showAll": "Show all",
+      "aiScope": "{n, plural, one {# reference of this list has} other {# references of this list have}} neither a suggestion nor your decision. The next run takes {k}, starting with the one shown and following the list.",
+      "aiScopeRedo": "{n, plural, one {# reference of this list is} other {# references of this list are}} still without your decision. The next run takes {k}, starting with the one shown, and replaces the suggestions they already have.",
+      "aiNothing": "Every reference in the list already has a suggestion or your decision.",
+      "aiNothingRedo": "Every reference in the list already has your decision.",
+      "aiNoPdf": "{n, plural, one {# reference of the list has no PDF yet and is left out.} other {# references of the list have no PDF yet and are left out.}}",
+      "aiSkipped": "{n, plural, one {# reference left aside: its PDF has no readable text (a scan?).} other {# references left aside: their PDF has no readable text (scans?).}}",
+      "aiBatch": "References per run",
+      "aiBatchAll": "The whole list",
+      "aiRedo": "Also redo the references that already have a suggestion",
+      "aiConfirm": "Ask the AI about {n} references? Each one is a call billed to the key used.",
+      "pagePrev": "Show the previous {n}",
+      "pageNext": "Show the next {n}",
+      "aiRunningCount": "AI suggestions: {ok} of {total}",
+      "aiLast": "Last run: {ok, plural, one {# suggestion saved} other {# suggestions saved}} out of {total}.",
+      "aiLastModel": "Model: {model}.",
+      "aiPartial": "{ok, plural, one {# suggestion saved} other {# suggestions saved}}, {failed, plural, one {# failure} other {# failures}}.",
+      "aiNone": "No suggestion saved.",
+      "aiSeePanel": "The AI panel says why.",
+      "aiErrorDetail": "Message from the provider",
+      "aiListMark": "AI suggests: {decision}",
+      "learnedTitle": "From your decisions",
+      "learnedIntro": "Learns from your inclusions and exclusions in this review to suggest a decision for the other records. No AI service: a small statistical model, computed on the server.",
+      "learnedProgress": "{n} of {min} decisions: {inc} included, {exc} excluded.",
+      "learnedNeed": "Opens at {min} inclusions or exclusions, at least {each} of each (maybe does not count).",
+      "learnedRun": "Compute the suggestions",
+      "learnedRerun": "Compute them again",
+      "learnedRunning": "Suggestions from your decisions",
+      "learnedDone": "Suggestions ready: the list now shows the records you are most likely to include first.",
+      "learnedFailed": "The suggestions could not be computed.",
+      "learnedLast": "Learned from {inc} inclusions and {exc} exclusions, {date}.",
+      "learnedQuality": "Estimated reliability: {level} (AUC {auc}).",
+      "learnedLevel": { "low": "low", "fair": "fair", "good": "good", "high": "very good" },
+      "learnedNew": "{n, plural, one {# decision} other {# decisions}} since then: compute again to learn from {n, plural, one {it} other {them}}.",
+      "learnedTerms": "Words that weigh most",
+      "learnedTermsInclude": "Toward inclusion:",
+      "learnedTermsExclude": "Toward exclusion:",
+      "learnedHow": "The AUC is the chance that a record you included scores above one you excluded, measured on decisions the model did not learn from. An exclusion is suggested only below what 19 in 20 of your inclusions scored.",
+      "learnedSuggests": "From your decisions:",
+      "learnedScore": "score {n}/100",
+      "learnedListMark": "From your decisions: {decision}",
+      "aiError": {
+        "nokey": "No usable {provider} key: add yours in this panel.",
+        "key": "{provider} refuses the saved key. Check that it was copied in full and that its project is active, or replace it: “remove”, then paste the new one.",
+        "model": "The model {model} is not available with this key (retired, or kept for older accounts). In the review settings, empty the “Screening model” field to use the default model, or enter another one.",
+        "quota": "{provider} usage limit reached for this key (requests per minute or per day, tight on free plans). Try again later, or enable billing on your {provider} account.",
+        "credit": "No credit left on the {provider} account of this key: top it up, then run again.",
+        "output": "The model sent back no readable answer for some references. Running again usually works.",
+        "other": "Something went wrong with {provider}. Its message is below."
+      },
+      "sortLabel": "List order",
+      "sort": {
+        "import": "Import order",
+        "title": "Title, A to Z",
+        "title_desc": "Title, Z to A",
+        "year_desc": "Year, newest first",
+        "year": "Year, oldest first",
+        "author": "First author, A to Z",
+        "journal": "Journal, A to Z",
+        "ai": "AI: include first",
+        "ai_exclude": "AI: exclude first",
+        "learned": "Your suggestions: include first",
+        "learned_exclude": "Your suggestions: exclude first"
+      }
+    },
+    "extraction": {
+      "title": "Data extraction",
+      "text": "Studies included at full text. The AI fills your form from each PDF with a quote per field; you verify next to the paper.",
+      "run": "Extract with AI",
+      "runHint": "{n} studies with a PDF and no draft",
+      "offList": "{value} (not in the list)",
+      "noDoi": "No DOI or link in the citation",
+      "doiPlaceholder": "DOI, handle or link (https://...)",
+      "doiHint": "No DOI in the citation: type it or, if the study has none, its handle or a link. It goes into the citation.",
+      "linkNotDoi": "No DOI in the citation: this is the link it holds.",
+      "doiChange": "Change the DOI or the link",
+      "status": {
+        "none": "Not started",
+        "draft": "Draft",
+        "verified": "Verified",
+        "failed": "Failed"
+      },
+      "verify": "Verify",
+      "saveVerified": "Save as verified",
+      "reExtract": "Run AI again",
+      "flags": "{errors} errors · {warnings} warnings",
+      "noFlags": "Nothing flagged",
+      "quote": "Source quote",
+      "noPdf": "No PDF on file for this study.",
+      "pdf": "PDF",
+      "textTab": "Extracted text",
+      "form": "Form",
+      "empty": "No study included at full text yet.",
+      "search": "Search title, authors…",
+      "fileFilter": "Imported file",
+      "allFiles": "All files",
+      "statusFilter": "Extraction status",
+      "allStatuses": "All statuses",
+      "noPdfFilter": "No PDF",
+      "shown": "{n} of {total} {total, plural, one {study} other {studies}}",
+      "noMatch": "No study matches these filters.",
+      "study": "Study",
+      "statusCol": "Status",
+      "allLabels": "All labels",
+      "labelFilter": "Label",
+      "running": "AI extraction",
+      "runFailed": "The extraction did not finish. Run it again.",
+      "runDone": "{ok, plural, one {# draft ready} other {# drafts ready}}, {failed} failed"
+    },
+    "prisma": {
+      "title": "PRISMA 2020",
+      "text": "Counts and diagram follow the official PRISMA 2020 template (CC BY 4.0).",
+      "variant": "Template",
+      "variants": {
+        "new_v1": "New review, databases and registers",
+        "new_v2": "New review, with other methods",
+        "updated_v1": "Updated review, databases and registers",
+        "updated_v2": "Updated review, with other methods"
+      },
+      "downloadSvg": "Download SVG",
+      "bySource": "By source",
+      "reasons": "Full-text exclusion reasons",
+      "source": "Source",
+      "alt": "PRISMA 2020 flow diagram",
+      "counts": {
+        "identified": "Records identified",
+        "duplicates": "Duplicates removed",
+        "screened": "Records screened",
+        "sought": "Reports sought",
+        "assessed": "Reports assessed",
+        "included": "Studies included"
+      }
+    },
+    "exports": {
+      "title": "Exports",
+      "text": "Download the records of each stage, filtered as you need, for a reference manager (RIS) or a spreadsheet (CSV, Excel).",
+      "records": "Records",
+      "stage": "Stage",
+      "stages": {
+        "ta": "Title and abstract screening",
+        "ft": "Full-text screening",
+        "extract": "Data extraction"
+      },
+      "stageText": {
+        "ta": "Every record left once duplicates are removed, with its decision and exclusion reason at each stage.",
+        "ft": "The records kept at title and abstract, with their full-text decision, exclusion reason and PDF.",
+        "extract": "The studies included at full text, with the value extracted for each field of the form."
+      },
+      "decision": "Decision",
+      "allDecisions": "All decisions",
+      "statuses": {
+        "include": "Included",
+        "maybe": "Maybe",
+        "exclude": "Excluded",
+        "conflict": "Conflicts",
+        "pending": "Pending"
+      },
+      "reason": "Exclusion reason",
+      "allReasons": "All reasons",
+      "noReason": "No reason given",
+      "pdf": "Full text (PDF)",
+      "allPdfs": "All",
+      "pdfs": {
+        "available": "PDF on file",
+        "missing": "No PDF",
+        "not_retrieved": "Not retrievable"
+      },
+      "extraction": "Extractions",
+      "extractionVerified": "Verified only",
+      "extractionAll": "All included studies, drafts too",
+      "file": "Imported file",
+      "allFiles": "All files",
+      "label": "Label",
+      "allLabels": "All labels",
+      "countRecords": "{n, plural, =0 {No record matches these filters.} one {# record} other {# records}}",
+      "countStudies": "{n, plural, =0 {No study matches these filters.} one {# study} other {# studies}}",
+      "formats": {
+        "ris": "RIS",
+        "csv": "CSV",
+        "xlsx": "Excel"
+      },
+      "other": "Other exports",
+      "otherText": "For the whole review, or for the searches of the files chosen alone. PRISMA counts every decision, so only the file filter applies here. Excel files open as they are in a spreadsheet; CSV files suit scripts.",
+      "decisions": "Decision log",
+      "prismaCounts": "PRISMA counts",
+      "allRecords": "Records, duplicates included"
+    },
+    "settings": {
+      "title": "Review settings",
+      "general": "General",
+      "criteria": "Screening criteria",
+      "inclusion": "Inclusion criteria",
+      "exclusion": "Exclusion criteria",
+      "reasons": "Exclusion reasons (one per line)",
+      "highlightInclude": "Keywords highlighted in green",
+      "highlightExclude": "Keywords highlighted in red",
+      "keywordHint": "Comma-separated, * as wildcard",
+      "team": "Team",
+      "required": "Reviewers needed per record",
+      "blind": "Blind mode",
+      "blindHint": "Reviewers do not see each other's decisions; admins do.",
+      "invite": "Invite by email",
+      "inviteRole": "Role",
+      "pending": "Pending invitations",
+      "form": "Extraction form",
+      "formHint": "The fields the AI extracts and you verify. Kinds: text, sentences, number, year, yesno, enum, multi, list, search (the study's search) and doi (the link of the DOI of the study's citation or, without a DOI, the link it holds), both filled in by Krinea and never asked of the AI. The arrows set the order of the form and of the export columns; \"Searches\" limits a field to the studies of some searches.",
+      "addField": "Add field",
+      "templates": "Templates",
+      "templateDefault": "PICO (default)",
+      "templateEnergy": "Energy modelling (51 fields)",
+      "importForm": "Import a form (CSV, Excel)",
+      "exportForm": "Download the form (Excel)",
+      "importReplace": "Replace the current form with the {n} fields of the file? Nothing is saved until you click Save.",
+      "imported": "{n, plural, one {# field read} other {# fields read}}: check the form, then click Save.",
+      "importHint": "To import a form, one row per field, with the column names in the first row: Key, Label, Kind, Options, Instruction for the AI, Required, Searches (French names work too). Searches are file names, separated by ; or |. The downloaded form is a model to fill in.",
+      "ai": "AI",
+      "aiProvider": "Provider",
+      "aiModelScreening": "Screening model",
+      "aiModelExtraction": "Extraction model",
+      "aiModelDefault": "default",
+      "navDuplicates": "Duplicates",
+      "danger": "Danger zone",
+      "archive": "Archive this review",
+      "deleteReview": "Delete this review",
+      "deleteConfirm": "Type the review title to confirm",
+      "field": {
+        "name": "Key",
+        "label": "Label",
+        "kind": "Kind",
+        "options": "Options (a | b | c)",
+        "hint": "Instruction for the AI",
+        "searches": "Searches",
+        "allSearches": "All",
+        "nSearches": "{n, plural, one {# search} other {# searches}}",
+        "required": "Required"
+      },
+      "sourcesNone": "No source yet: import search results first.",
+      "sourcesCount": "{n} records",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "keepTitle": "Record kept among duplicates",
+      "keepHint": "When the same study is found several times, one record is kept and its empty fields are filled from the others. Choose which one.",
+      "rule": {
+        "complete": "The most complete record",
+        "completeHint": "The default: the one with an abstract, a DOI, keywords and so on.",
+        "file": "Follow the order of my imported files",
+        "fileHint": "For instance one file per search query, the most reliable first. Each study then belongs to the file of the record kept: the file filters, the AI runs, the keywords of each search and the exports follow it.",
+        "database": "Follow the order of the databases",
+        "databaseHint": "PubMed, Scopus, Web of Science and so on."
+      },
+      "rank": "Rank",
+      "filesNone": "No imported file yet.",
+      "keepNext": "Applies to the next duplicate detection and to the suggestions on the pairs to check. Between two records of the same file or database, the most complete one is kept."
+    }
+  },
+  "userSettings": {
+    "title": "Your settings",
+    "profile": "Profile",
+    "aiKeys": "AI providers",
+    "aiKeysText": "Your own keys are encrypted at rest and never logged. They always take precedence over included credits.",
+    "addKey": "Save key",
+    "removeKey": "Remove",
+    "usage": "AI usage this month",
+    "included": "Included credits",
+    "ownKey": "With your own keys",
+    "tokens": "{n} tokens",
+    "plan": "Plan",
+    "newPassword": "New password",
+    "name": "Name"
+  },
+  "pages": {
+    "about": {
+      "title": "About Krinea",
+      "description": "Why this workbench exists, who builds it and how it stays open."
+    },
+    "guide": {
+      "title": "User guide",
+      "description": "How to run a systematic review in Krinea, step by step: import, duplicates, screening, AI, full texts, extraction, exports and PRISMA."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "What we store, where, why, and what you can do about it."
+    },
+    "terms": {
+      "title": "Terms of service",
+      "description": "The rules of the hosted edition, in plain language."
+    },
+    "legal": {
+      "title": "Legal notice",
+      "description": "Publisher, host and intellectual property."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Institutions, free access requests, support and bugs."
+    },
+    "security": {
+      "title": "Security and data",
+      "description": "Where your data lives, how your AI keys are protected, and what is not in place yet."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "lede": "Every message is read by a real person, in French or in English. Bugs and feature requests move fastest on GitHub, while institutional requests, free access and anything private go by e-mail.",
+    "institutions": {
+      "title": "Institutions",
+      "text": "Single sign-on, admin console, invoicing and a data processing agreement for universities and organisations. Tell us the number of reviewers, the review types and your data requirements."
+    },
+    "lowIncome": {
+      "title": "Free Pro access",
+      "text": "Reviewers at institutions in low-income countries get the Pro plan for free. Write from your institutional e-mail address with your name and department."
+    },
+    "support": {
+      "title": "Support and bugs",
+      "text": "The issue tracker is public: search it first, then open an issue with what you did, what you expected and what happened. Questions and ideas go to Discussions. Security vulnerabilities never go in a public issue: report them privately by e-mail or through GitHub private vulnerability reporting.",
+      "issues": "Open an issue on GitHub",
+      "discussions": "Ask in GitHub Discussions"
+    },
+    "email": "For private matters, write to",
+    "response": "We answer within five working days; there is no phone line or live chat."
+  },
+  "seo": {
+    "title": "Krinea: open-source systematic review software",
+    "description": "Import references, remove duplicates, screen titles and abstracts with your team, extract data with an AI that quotes its sources, and report with the official PRISMA 2020 diagram. Free to self-host, hosted in the EU."
+  },
+  "admin": {
+    "title": "Administration",
+    "description": "What happens on this Krinea instance. Visible only to the addresses listed in ADMIN_EMAILS on the API.",
+    "adminsOnly": "This page is reserved for administrators.",
+    "generated": "Figures at {time}",
+    "activeHint": "An account counts as active on a day it signed in or recorded a decision.",
+    "totals": {
+      "users": "Accounts",
+      "verified": "Verified e-mail",
+      "google": "Google sign-in",
+      "signups7": "Sign-ups, 7 days",
+      "signups30": "Sign-ups, 30 days",
+      "active7": "Active, 7 days",
+      "active30": "Active, 30 days",
+      "reviews": "Reviews",
+      "imports": "Imports",
+      "records": "Records",
+      "decisions": "Decisions",
+      "extractions": "Extractions",
+      "extractionsVerified": "{n} verified",
+      "aiCalls": "AI calls",
+      "aiTokens": "AI tokens"
+    },
+    "charts": {
+      "signups": "Sign-ups per day",
+      "active": "Active accounts per day",
+      "decisions": "Screening decisions per day",
+      "days": "last 30 days"
+    },
+    "users": {
+      "title": "Latest accounts",
+      "email": "E-mail",
+      "name": "Name",
+      "method": "Sign-up",
+      "verified": "Verified",
+      "reviews": "Reviews",
+      "created": "Created",
+      "lastLogin": "Last sign-in",
+      "never": "never",
+      "yes": "yes",
+      "no": "no",
+      "methods": {
+        "google": "Google",
+        "password": "password",
+        "email_link": "e-mail link"
+      }
+    },
+    "reviews": {
+      "title": "Latest reviews",
+      "review": "Review",
+      "owner": "Owner",
+      "records": "Records",
+      "decisions": "Decisions",
+      "members": "Members",
+      "updated": "Updated",
+      "archived": "archived"
+    },
+    "audience": {
+      "title": "Audience of the public site",
+      "description": "Counted on the server, without cookies: the page, the day, the language, the referring domain and a daily fingerprint that keeps no IP address. The application itself is not counted.",
+      "views7": "Page views, 7 days",
+      "views30": "Page views, 30 days",
+      "visitors7": "Visitors, 7 days",
+      "visitors30": "Visitors, 30 days",
+      "visitorsHint": "Distinct visitors per day, added up",
+      "viewsChart": "Page views per day",
+      "visitorsChart": "Visitors per day",
+      "page": "Page",
+      "source": "Source",
+      "views": "Views",
+      "direct": "Direct or internal",
+      "empty": "Nothing counted yet."
+    }
+  }
+}

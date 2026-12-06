@@ -1,0 +1,6 @@
+# Streamlit edition (review_app.py). Install from the repository root:
+#   pip install -r requirements.txt
+# The engine (parsers, deduplication, screening, extraction, PDF text, LLM providers) comes
+# from packages/core; its own dependencies are declared in packages/core/pyproject.toml.
+streamlit>=1.35.0
+./packages/core[excel,llm]

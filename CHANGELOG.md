@@ -1,0 +1,186 @@
+# Changelog
+
+What each version of Krinea contains, newest first. Version numbers follow
+[semantic versioning](https://semver.org); every GitHub release is archived on
+Zenodo with its own DOI.
+
+## [Unreleased]
+
+- **Interface.** The pages of the application have a quieter look: white
+  panels on a light grey canvas under a header in the blue of the brand, the
+  name and the type of the review on one line above its tabs, the key figures
+  of a page in one band, and labels in plain case instead of capitals. Counts
+  are written with the separators of the language (1,485 or 1 485). The words
+  the French interface still showed in English (table headings, activity log,
+  PRISMA counts, a few settings) are translated; what you write yourself, such
+  as the fields of the extraction form, stays as you wrote it.
+- **Interface.** The application takes the whole width of the window, as the
+  public site does, instead of a centred column: the logo stays at the left
+  edge from one to the other, and the pages use a wide screen, or the room
+  gained by zooming out.
+- **Settings.** The settings of a review have a menu of their sections that
+  stays in view, and the AI settings come before the extraction form
+  instead of after it.
+- **Screening.** The filters are more compact and the order of the list sits
+  at the end of their bar. The decision buttons stay at the bottom of the
+  window while you read a long abstract or a PDF. The highlight keywords sit
+  under the reference, their two lists side by side, instead of at the end of
+  the panels on the right.
+- **Screening.** The list of records shows sooner: the counts of the
+  highlight keywords are no longer worked out again at each visit, which
+  held up the list on a review with many records or many keywords. The
+  server keeps them until the records or the keywords change, counts them
+  several times faster when it has to, and the page asks for them, for the
+  choices of the filters and for the AI panel once the list is there
+  instead of all at once. Recording a decision, or adding a PDF to a record,
+  no longer reads the decisions of the whole review to answer about that one
+  record, and the page asks for the list once after a decision instead of
+  twice: both weighed on the server at each decision of a review of 20,000
+  records, and slowed every review on it.
+- **Extraction.** With the form, the AI is now told the sub-question of the
+  search a study belongs to, when that search has one, next to the research
+  question of the review. It reads it at each extraction: a sub-question
+  written later applies to the next ones. The inclusion and exclusion
+  criteria are still not given to an extraction.
+- **Extraction form.** A "doi" field no longer stays empty for a study
+  without a DOI: it shows the link its citation holds, and you can type a
+  DOI, a handle or a link, which goes into the citation and the exports.
+  The pencil next to the field changes a DOI or a link already there.
+- **Fixed.** The screening pages could scroll far below their content when
+  the list held suggestions from the AI or from your decisions.
+- **Fixed.** On a phone, the account menu had no link to the list of reviews
+  or to the documentation: it now holds both.
+- **Fixed.** On a phone, the overview of a review, the extraction page and
+  the settings of a review were wider than the screen, and so were the
+  screening pages when a highlight keyword was longer than the screen.
+- **Screening.** The views, filters and order of the list sit in a bar above
+  the columns, so the list keeps its column for the references: it shows
+  about five of them at least, on a small screen or zoomed in too, and stays
+  in view while the page scrolls.
+- **Extraction.** The list of studies can be ordered as the screening lists
+  are: import order, title, year, first author or journal.
+- **Exports.** The decision log, the PRISMA counts and the records export
+  also come as Excel files, which a spreadsheet opens as they are, whatever
+  separator it expects of a CSV.
+- **PRISMA.** The boxes of the diagram are wider and as tall as their text
+  needs: long source names and exclusion reasons no longer run out of
+  their box, and the rows below move down.
+- **Exports.** The decision log, the PRISMA counts and the records export
+  can be limited to one or more imported files, for example to report each
+  search of a review on its own; the records export names the file of each
+  record.
+- **Fixed.** PRISMA counted a database once more for each study it found
+  that was merged as a duplicate: each record now counts once, for the
+  database it was imported from.
+- **Large reviews.** Reviews of 20,000 references and more stay within the
+  memory of a small server: imports, record lists, exports and the suggestions
+  learned from your decisions read and write in batches instead of holding
+  everything at once, and an import no longer holds up the other users.
+- **Full text and extraction.** Many PDFs can be added at once: Krinea finds
+  the study of each one by its DOI (metadata, first page or file name), its
+  title or its file name, and lists them for you to check, change or leave out
+  before they are added.
+- **Screening and extraction.** The views, files and labels of the lists (and
+  the statuses in extraction) can be ticked several at once, for example the
+  records you included and those you marked maybe, or two searches together.
+  A record shows when it matches any value ticked in a filter, and every
+  filter used; AI runs follow the same list.
+- **Screening.** Suggestions learned from your own decisions, with no AI
+  service: after 50 inclusions or exclusions at title and abstract (at least 5
+  of each), Krinea scores how likely you are to include each reference, orders
+  the list by it, shows the suggestion beside the AI's, fills in the exclusion
+  reason of lookalike references, and says how reliable it is. Each reviewer's
+  suggestions learn from their own decisions only.
+- **Extraction.** On a wide screen, the PDF stays in view while the form
+  scrolls, so the paper no longer has to be scrolled back to.
+- **Fixed.** In data extraction, the AI's answers to choice fields whose options
+  have capitals (such as "Capacity expansion") now show: they were saved in
+  lower case and the boxes looked empty. Options are matched regardless of
+  case, accents, spaces, hyphens and underscores, existing extractions
+  included. An answer outside the options shows as "not in the list" instead
+  of an empty choice, and an AI answer cut off before the last fields says so.
+- **Extraction form.** A "doi" field holds the link of the DOI of the study's
+  citation, filled in by Krinea and never asked of the AI; a study without a
+  DOI lets you type it into its citation. In the Excel exports, DOIs and web
+  addresses are links you can click.
+- **Guide.** A user guide on the site (`/guide`, in English and French) walks
+  through a review step by step; the "Documentation" link opens it.
+- **Extraction form.** It can be imported from a CSV or Excel file (column
+  names in English or French) and downloaded as a model; the import fills the
+  form, which is saved only when you save it.
+- **AI.** The AI panel takes any number of records per run, from the record
+  on screen (one by default at full text, 50 at title and abstract) up to the
+  whole list, and can redo the suggestions already made. A run follows the
+  whole list as filtered and ordered, not only the records loaded on the page,
+  and a long run lets other jobs through every 50 records.
+- **Screening.** The list goes past its first 200 records, and it can be
+  ordered with the AI's exclusions first. At full text, reports flagged not
+  retrievable leave the records to screen and the counts of what is left, and
+  the list has "No PDF yet" and "Not retrievable" views.
+- **Fixed.** The AI screening now receives the review's research question,
+  which it never did. In full-text screening the AI only reads records with a
+  readable PDF: records without a PDF are left out, and scans without text are
+  left aside, so no call is spent on a title and abstract alone.
+- **Fixed.** A PDF lost from storage is cleared from its record, so it can be
+  uploaded or looked for again; the full-text view can also replace or remove
+  a PDF, and `/health` says where PDFs are stored.
+- **Exports.** Each filter takes several values: several files, decisions,
+  reasons, labels or PDF states at once.
+- **Searches.** Each imported file (one search) can have its own sub-question
+  and inclusion and exclusion criteria, shown while screening its records and
+  given to the AI with the review's own criteria.
+- **Extraction.** The fields of the form can be reordered, and a field can be
+  limited to the studies of some searches: a study shows, gets extracted and
+  is checked with the general fields and those of its search. A field of kind
+  "search", added to the form if wanted, holds the study's search (its file
+  name), filled in by Krinea.
+- **Files.** When duplicates are kept by the order of the imported files, each
+  study belongs only to the file of the record kept: file filters, AI runs,
+  keywords of each search and exports follow it. Screening exports gain a
+  `file` column.
+
+## [0.2.0] - 2026-11-20
+
+- **AI.** New reviews use Google Gemini, with `gemini-3.8-flash` for screening
+  suggestions and extraction drafts. Existing reviews keep their settings.
+- **Exports.** A new Exports tab exports the records of each stage (title and
+  abstract, full text, extraction) as RIS, CSV or Excel, filtered by decision,
+  exclusion reason, PDF, imported file and label, with the number of records
+  shown first.
+- **Screening.** The exclusion reason has a "No reason" choice that empties it.
+- **Fixed.** In a blind review, the decision log export no longer shows a
+  reviewer the other reviewers' decisions.
+
+## [0.1.0] - 2026-11-19
+
+First archived release, the version running on krinea.org. DOI:
+[10.5281/zenodo.24380294](https://doi.org/10.5281/zenodo.24380294).
+
+- **Accounts and teams.** Sign-in with a password, an e-mail link or Google;
+  reviews with roles and e-mail invitations.
+- **Imports.** RIS, BibTeX, PubMed, Web of Science, CSV and Excel exports;
+  duplicate detection with candidates to review.
+- **Screening.** Title/abstract and full-text screening, blind double
+  screening with conflicts and consensus, keyboard shortcuts, highlighted
+  keywords, and a queue that can be ordered by title, year, first author,
+  journal or AI suggestion.
+- **AI assistance.** Screening suggestions and extraction drafts run as
+  background jobs on Anthropic Claude, Google Gemini or DeepSeek models, with
+  the reviewer's own key or included credits. A run waits out rate limits,
+  stops on errors it cannot recover from (key refused, model unavailable,
+  quota or credit exhausted) and says what went wrong.
+- **Extraction.** Forms defined by the review authors; the AI fills each field
+  with a verbatim quote, the reviewer verifies it beside the PDF, and the AI's
+  values are kept next to the verified ones.
+- **Full texts.** PDF upload and open-access lookup through Unpaywall.
+- **Reporting.** PRISMA 2020 flow diagram and exports.
+- **Interface.** English and French.
+- **Engine.** `krinea_core` (MIT licence): parsers, deduplication, screening
+  logic, extraction forms, LLM calls with usage, PDF text, PRISMA 2020 SVG
+  renderer.
+- **Streamlit edition.** The original single-user application
+  (`review_app.py`), on the same engine.
+
+[Unreleased]: https://github.com/aymardino/krinea/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/aymardino/krinea/releases/tag/v0.2.0
+[0.1.0]: https://github.com/aymardino/krinea/releases/tag/v0.1.0
